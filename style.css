@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 15px;
+}
+li,h1,ul{
+    display: inline;
+}
+ul{
+    margin-left: 60%;
+}
+li:hover{
+    color: paleturquoise;
+}
+li{
+    cursor: pointer;
+}
+.container{
+    position: relative;
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* background with fade animation*/
+.background{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100px;
+    height:100px;
+    background: linear-gradient(135deg,balck,);url(https://tenor.com/search/prime-gifs) center/cover no repeat;
+    animation:  ease-in-out 6s infinite;
+    z-index: 1;
+}
+@keyframes fadeInOut{
+    0%,100%{opacity:0.7;}
+    50%{opacity:1;}
+}
+/*:content-overlay*/
+.content-overlay{
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    max-width: 80%;
+    width: 100%;
+    padding: 80px;
+}
+.text-sequence{
+    position: relative;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.text-item{
+    position:absolute;
+    opacity:0;
+    transform: translateY(30px);
+    animation: textsequence 9s infinite;
+    width: 100%;
+}
+.text-item:nth-child(1){
+    animation-delay: 0s;
+}
+.text-item:nth-child(2){
+    animation-delay: 3s;
+}
+.text-item:nth-child(3){
+    animation-delay: 6s;
+}
+@keyframes textsequence{
+    0%,22%{
+        opacity: 0;
+        transform: translateY(30px) scale(0.9);
+    }
+        33%,55%{
+            opacity: 0;
+            transform: translateY(0) scale(1);}
+            66%,100%{
+                opacity: 0;
+        transform: translateY(-30px) scale(0.9);
+            }
+}.main-title{
+    font-size: 4.5rem;
+    font-weight:900;
+    letter-spacing: 0.1em;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+    line-height:1.1;
+}
+.hightlight{
+    color: blue;
+    text-shadow: 3px 3px 6px rgba(37,99,235,0.5);
+}
+.subtitle{
+    font-size: 4rem;
+    font-weight: 8oo;
+    letter-spacing: 0.15em;
+    text-shadow: 3px 3px 6px rgba(0,0,0,0.8);
+    margin-top: 1rem;
+}
